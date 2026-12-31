@@ -23,14 +23,13 @@ authors:
     orcid: "https://orcid.org/0000-0001-8531-0531"
 repository-code: "https://github.com/ichristov/viscoelastic-lubrication"
 url: "https://github.com/ichristov/viscoelastic-lubrication"
-# identifiers: add the Zenodo concept DOI and the version DOI once the v1.0.0 release is archived.
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXXX"
-#     description: "Concept DOI: always resolves to the latest release"
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXXX"
-#     description: "Version DOI: the v1.0.0 release archived on Zenodo"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25850908"
+    description: "Concept DOI: always resolves to the latest release"
+  - type: doi
+    value: "10.5281/zenodo.25850909"
+    description: "Version DOI: the v1.0.0 release archived on Zenodo"
 license: BSD-3-Clause
 # CFF allows one license field, so the code license is given here. The repository is
 # dual-licensed cell by cell: BSD-3-Clause for code, CC-BY-4.0 for text, figures and data.
@@ -52,4 +51,4 @@ keywords:
   - viscoelasticity
 # Must match the GitHub release tag that Zenodo archives.
 version: "1.0.0"
-# date-released: set on the day v1.0.0 is tagged.
+date-released: "2026-12-31"

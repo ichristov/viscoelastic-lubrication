@@ -1,8 +1,6 @@
 # viscoelastic-lubrication
 
-<!-- Zenodo badge and DOI: fill in once the v1.0.0 release is archived.
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25850908.svg)](https://doi.org/10.5281/zenodo.25850908)
 [![Code: BSD-3-Clause](https://img.shields.io/badge/code-BSD--3--Clause-blue.svg)](LICENSE)
 [![Text, figures and data: CC BY 4.0](https://img.shields.io/badge/text%2C%20figures%20%26%20data-CC--BY--4.0-lightgrey.svg)](LICENSE-TEXT)
 [![made with Jupyter](https://img.shields.io/badge/made%20with-Jupyter-F37626?logo=jupyter&logoColor=white)](https://github.com/ichristov/viscoelastic-lubrication/tree/main/notebooks)
@@ -71,7 +69,7 @@ The scripts, the long runs, the data files and their checksums are described in 
 
 ## Citing
 
-To cite the notebooks themselves, cite the Zenodo archive of the release you used (the DOI will be given here once the first release is archived).
+To cite the notebooks themselves, cite the Zenodo archive of the release you used. The DOI [10.5281/zenodo.25850908](https://doi.org/10.5281/zenodo.25850908) always resolves to the latest release, and each release has a DOI of its own (v1.0.0: [10.5281/zenodo.25850909](https://doi.org/10.5281/zenodo.25850909)).
 
 Please cite the paper whose results you use:
 
