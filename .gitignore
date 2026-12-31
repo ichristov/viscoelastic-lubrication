@@ -2,8 +2,6 @@
 .ipynb_checkpoints
 .venv
 .vscode
-.claude
-not-ready-for-github
 __pycache__
 
 ## Core latex/pdflatex auxiliary files:

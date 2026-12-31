@@ -1,0 +1,6 @@
+quantity,De,ratio_at_De
+# notebooks/oldroydb_cylinder_dilute.ipynb: the De at which the benchmark over the first term of
+# its series equals 0.9 (X = 80, N = (40, 16), rtol 1e-8; Brent, xtol 1e-4)
+L,0.18791,0.90000
+D,0.07561,0.90000
+w,0.10797,0.89999

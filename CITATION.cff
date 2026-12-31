@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "viscoelastic-lubrication: Lubrication theory of the Oldroyd-B model for a cylinder sliding along a wall, and a reanalysis of sliding experiments in Boger fluids"
+abstract: >-
+  Annotated Jupyter notebooks and scripts behind the paper 'Torque and lift on a cylinder
+  sliding along a wall in a viscoelastic liquid'. The notebooks derive the lubrication
+  equations of the Oldroyd-B model for the film between the cylinder and the wall; expand them
+  in the Deborah number with exact coefficients, for a cylinder held from rotating and for one
+  free to rotate, and obtain the first three orders again from the reciprocal theorem; solve
+  the problem at any Deborah number at first order in the polymer viscosity, by integrating
+  the polymer stress along the Newtonian streamlines; find, at that order, the rate at which
+  the coefficients of the expansion grow from the path lines of the Newtonian flow; and reanalyze the sliding
+  experiments of Oratis, van den Berg, Bertin and Snoeijer (EPL 149, 63002, 2025) against the
+  Deborah number. The scripts hold the long runs, their recorded coefficients, the values read
+  from the figures of that article, and the figures of the paper.
+type: software
+authors:
+  - family-names: Christov
+    given-names: Ivan C.
+    affiliation: "School of Mechanical Engineering, Purdue University, West Lafayette, Indiana 47907, USA"
+    email: christov@purdue.edu
+    website: "https://christov.tmnt-lab.org"
+    orcid: "https://orcid.org/0000-0001-8531-0531"
+repository-code: "https://github.com/ichristov/viscoelastic-lubrication"
+url: "https://github.com/ichristov/viscoelastic-lubrication"
+# identifiers: add the Zenodo concept DOI and the version DOI once the v1.0.0 release is archived.
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXXX"
+#     description: "Concept DOI: always resolves to the latest release"
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXXX"
+#     description: "Version DOI: the v1.0.0 release archived on Zenodo"
+license: BSD-3-Clause
+# CFF allows one license field, so the code license is given here. The repository is
+# dual-licensed cell by cell: BSD-3-Clause for code, CC-BY-4.0 for text, figures and data.
+# See LICENSE, LICENSE-TEXT and the "Licenses" section of the README.
+keywords:
+  - Boger fluids
+  - Borel summation
+  - Deborah number
+  - fluid mechanics
+  - Jupyter notebooks
+  - lubrication theory
+  - non-Newtonian fluids
+  - normal stresses
+  - Oldroyd-B
+  - perturbation series
+  - polymeric fluids
+  - reciprocal theorem
+  - reproducible research
+  - viscoelasticity
+# Must match the GitHub release tag that Zenodo archives.
+version: "1.0.0"
+# date-released: set on the day v1.0.0 is tagged.

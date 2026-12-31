@@ -1,0 +1,37 @@
+{
+  "title": "viscoelastic-lubrication: Lubrication theory of the Oldroyd-B model for a cylinder sliding along a wall, and a reanalysis of sliding experiments in Boger fluids",
+  "description": "Annotated Jupyter notebooks and scripts behind the paper \"Torque and lift on a cylinder sliding along a wall in a viscoelastic liquid\". The notebooks derive the lubrication equations of the Oldroyd-B model for the film between the cylinder and the wall; expand them in the Deborah number with exact coefficients, for a cylinder held from rotating and for one free to rotate, and obtain the first three orders again from the reciprocal theorem; solve the problem at any Deborah number at first order in the polymer viscosity, by integrating the polymer stress along the Newtonian streamlines; find, at that order, the rate at which the coefficients of the expansion grow from the path lines of the Newtonian flow; and reanalyze the sliding experiments of Oratis, van den Berg, Bertin and Snoeijer (EPL 149, 63002, 2025) against the Deborah number. The scripts hold the long runs, their recorded coefficients, the values read from the figures of that article, and the figures of the paper.",
+  "creators": [
+    {
+      "name": "Christov, Ivan C.",
+      "affiliation": "School of Mechanical Engineering, Purdue University, West Lafayette, Indiana 47907, USA",
+      "orcid": "0000-0001-8531-0531"
+    }
+  ],
+  "license": "bsd-3-clause",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "Boger fluids",
+    "Borel summation",
+    "Deborah number",
+    "fluid mechanics",
+    "Jupyter notebooks",
+    "lubrication theory",
+    "non-Newtonian fluids",
+    "normal stresses",
+    "Oldroyd-B",
+    "perturbation series",
+    "polymeric fluids",
+    "reciprocal theorem",
+    "reproducible research",
+    "viscoelasticity"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1209/0295-5075/adbcd2",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

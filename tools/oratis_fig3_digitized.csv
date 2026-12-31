@@ -1,0 +1,184 @@
+panel,series,psi1_legend,shape,shape_legend,x_name,x,U
+# Fig. 3(a), (b) of Oratis et al. (2025), EPL 149, 63002: U in cm/s against x = U_St (a) or U_th (b) in cm/s
+# page 6 converted to SVG by pdftocairo; marker centers (bounding-box centers) and ticks read from the vector
+# paths; series = row of the legend of (b), matched by fill color; shape_legend = legend of (a), empty if not listed;
+# each axis calibrated as log10 on its decade ticks; largest deviation of the decade and minor ticks, in decades:
+#   (a): log10 U_St = 0.01322382*x + -0.148820, log10 U = -0.02778758*y + 3.794108; deviation 6.2e-05 (13 + 20 minor ticks)
+#   (a): 87 points; per (series, shape): 1 circle 7, 1 down 6, 1 left 6, 1 square 7, 1 up 5, 2 circle 9, 2 down 7, 2 left 5, 2 square 8, 2 up 6, 3 circle 7, 3 down 7, 3 square 7
+#   (b): log10 U_th = 0.03167768*x + -8.882656, log10 U = -0.02852050*y + 3.863302; deviation 1.2e-04 (33 + 20 minor ticks)
+#   (b): 87 points; per (series, shape): 1 circle 7, 1 down 6, 1 left 6, 1 right 5, 1 square 7, 2 circle 9, 2 down 7, 2 left 5, 2 right 6, 2 square 8, 3 circle 7, 3 down 7, 3 square 7
+#   (b): the red line U = U_th, at its 4 vertices: largest |log10 U - log10 U_th| = 6.2e-04
+a,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_St,46.7650,1.0849
+a,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_St,55.2020,1.7350
+a,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_St,68.7765,2.7760
+a,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_St,80.1389,3.3799
+a,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_St,94.6306,4.2383
+a,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_St,105.7620,4.9296
+a,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_St,120.9260,5.7558
+a,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_St,19.2619,0.5322
+a,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_St,23.4469,0.9693
+a,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_St,27.9101,1.3464
+a,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_St,30.1607,1.5095
+a,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_St,33.1183,1.7783
+a,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_St,40.5375,2.2260
+a,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_St,40.5230,0.3961
+a,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_St,56.8715,1.3644
+a,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_St,68.0239,1.8504
+a,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_St,74.4728,2.0611
+a,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_St,84.2539,2.5226
+a,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_St,91.6672,2.7969
+a,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_St,121.5967,2.6679
+a,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_St,150.7521,3.9003
+a,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_St,180.1002,5.4827
+a,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_St,207.5579,6.7475
+a,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_St,228.3593,7.9219
+a,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_St,268.3904,9.2948
+a,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_St,310.0822,11.1149
+a,1,psi1 = 0.07,up,,U_St,129.5935,2.5787
+a,1,psi1 = 0.07,up,,U_St,151.0303,3.3841
+a,1,psi1 = 0.07,up,,U_St,171.6710,3.9395
+a,1,psi1 = 0.07,up,,U_St,186.5983,4.3477
+a,1,psi1 = 0.07,up,,U_St,203.1373,4.8115
+a,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,31.2266,0.6380
+a,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,43.9002,1.1754
+a,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,51.8604,1.6703
+a,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,65.4679,2.2047
+a,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,80.5737,2.9695
+a,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,89.9874,3.4250
+a,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,101.7094,4.3701
+a,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,113.0195,4.6939
+a,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,122.1257,5.2494
+a,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,14.7357,0.4170
+a,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,17.7295,0.6493
+a,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,21.8528,0.9740
+a,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,25.3919,1.1305
+a,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,27.9383,1.3493
+a,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,31.8891,1.6475
+a,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,37.0294,1.8067
+a,2,psi1 = 0.13,left,Aluminum (R = 1.0 cm),U_St,47.2992,1.3798
+a,2,psi1 = 0.13,left,Aluminum (R = 1.0 cm),U_St,57.4904,1.9027
+a,2,psi1 = 0.13,left,Aluminum (R = 1.0 cm),U_St,65.0256,2.3651
+a,2,psi1 = 0.13,left,Aluminum (R = 1.0 cm),U_St,70.9746,2.5832
+a,2,psi1 = 0.13,left,Aluminum (R = 1.0 cm),U_St,76.3155,2.7021
+a,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,79.4697,1.4158
+a,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,118.6677,2.9821
+a,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,142.9549,3.7535
+a,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,168.5151,4.7139
+a,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,214.2297,6.1461
+a,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,229.2165,6.7728
+a,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,260.9924,8.0024
+a,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,302.9370,9.3648
+a,2,psi1 = 0.13,up,,U_St,75.6108,1.1395
+a,2,psi1 = 0.13,up,,U_St,107.4165,2.1885
+a,2,psi1 = 0.13,up,,U_St,130.8637,3.2051
+a,2,psi1 = 0.13,up,,U_St,147.7081,3.9400
+a,2,psi1 = 0.13,up,,U_St,162.5114,4.2638
+a,2,psi1 = 0.13,up,,U_St,175.9083,5.0822
+a,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,29.3258,0.4594
+a,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,44.7516,1.1560
+a,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,56.0222,1.6695
+a,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,68.8583,2.3325
+a,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,79.7965,2.9635
+a,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,90.7397,3.4177
+a,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_St,99.9465,3.8984
+a,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,16.2647,0.4017
+a,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,21.1106,0.7214
+a,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,24.6465,1.0525
+a,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,25.6073,1.0745
+a,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,28.7730,1.3637
+a,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,31.3923,1.5196
+a,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_St,35.3215,1.7865
+a,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,72.1020,1.0320
+a,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,116.1955,2.5939
+a,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,142.7510,3.5363
+a,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,171.5180,4.6379
+a,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,200.5684,5.5892
+a,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,226.0353,6.6065
+a,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_St,249.9191,7.4990
+b,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_th,1.8416,1.0851
+b,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_th,3.0577,1.7352
+b,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_th,6.0285,2.7766
+b,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_th,9.7296,3.3804
+b,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_th,16.5340,4.2387
+b,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_th,23.7697,4.9300
+b,1,psi1 = 0.07,circle,Brass (R = 0.5 cm),U_th,37.3169,5.7570
+b,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_th,0.3253,0.5305
+b,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_th,0.5988,0.9662
+b,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_th,1.0387,1.3421
+b,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_th,1.3324,1.5048
+b,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_th,1.8078,1.7724
+b,1,psi1 = 0.07,down,Aluminum (R = 0.6 cm),U_th,3.5913,2.2189
+b,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_th,0.3326,0.3962
+b,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_th,0.9380,1.3645
+b,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_th,1.6346,1.8504
+b,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_th,2.1722,2.0612
+b,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_th,3.2145,2.5229
+b,1,psi1 = 0.07,left,Aluminum (R = 1.0 cm),U_th,4.2186,2.7977
+b,1,psi1 = 0.07,right,Aluminum (R = 1.6 cm),U_th,3.3415,2.5171
+b,1,psi1 = 0.07,right,Aluminum (R = 1.6 cm),U_th,5.3692,3.3028
+b,1,psi1 = 0.07,right,Aluminum (R = 1.6 cm),U_th,8.0216,3.8455
+b,1,psi1 = 0.07,right,Aluminum (R = 1.6 cm),U_th,10.4480,4.2436
+b,1,psi1 = 0.07,right,Aluminum (R = 1.6 cm),U_th,13.7192,4.6967
+b,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_th,8.2405,2.6684
+b,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_th,15.9214,3.9006
+b,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_th,27.6207,5.4838
+b,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_th,43.1225,6.7486
+b,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_th,58.4435,7.9231
+b,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_th,98.8217,9.2950
+b,1,psi1 = 0.07,square,Steel (R = 0.7 cm),U_th,160.8376,11.1148
+b,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,1.0188,0.6381
+b,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,2.8617,1.1756
+b,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,4.7589,1.6708
+b,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,9.7602,2.2053
+b,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,18.7050,2.9696
+b,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,26.6164,3.4249
+b,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,39.6574,4.3700
+b,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,56.4227,4.6943
+b,2,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,73.6884,5.2498
+b,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,0.2696,0.4156
+b,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,0.4752,0.6471
+b,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,0.9072,0.9709
+b,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,1.4540,1.1268
+b,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,1.9714,1.3450
+b,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,3.0295,1.6423
+b,2,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,5.0036,1.8008
+b,2,psi1 = 0.13,left,Aluminum (R = 1.0 cm),U_th,1.1474,1.3800
+b,2,psi1 = 0.13,left,Aluminum (R = 1.0 cm),U_th,2.1028,1.9029
+b,2,psi1 = 0.13,left,Aluminum (R = 1.0 cm),U_th,3.0989,2.3653
+b,2,psi1 = 0.13,left,Aluminum (R = 1.0 cm),U_th,4.0966,2.5838
+b,2,psi1 = 0.13,left,Aluminum (R = 1.0 cm),U_th,5.1784,2.7025
+b,2,psi1 = 0.13,right,Aluminum (R = 1.6 cm),U_th,1.3829,1.1125
+b,2,psi1 = 0.13,right,Aluminum (R = 1.6 cm),U_th,4.0461,2.1365
+b,2,psi1 = 0.13,right,Aluminum (R = 1.6 cm),U_th,7.4669,3.1284
+b,2,psi1 = 0.13,right,Aluminum (R = 1.6 cm),U_th,10.9259,3.8465
+b,2,psi1 = 0.13,right,Aluminum (R = 1.6 cm),U_th,14.8141,4.1627
+b,2,psi1 = 0.13,right,Aluminum (R = 1.6 cm),U_th,19.1335,4.9598
+b,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,4.2675,1.4160
+b,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,14.4103,2.9826
+b,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,25.4919,3.7534
+b,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,42.3916,4.7148
+b,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,90.1716,6.1469
+b,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,112.0048,6.7746
+b,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,171.0470,8.0028
+b,2,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,283.0269,9.3668
+b,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,0.8177,0.4594
+b,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,2.9474,1.1560
+b,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,5.8675,1.6695
+b,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,11.1270,2.3325
+b,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,17.7117,2.9639
+b,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,26.7571,3.4183
+b,3,psi1 = 0.13,circle,Brass (R = 0.5 cm),U_th,36.7262,3.8986
+b,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,0.3545,0.4005
+b,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,0.7935,0.7190
+b,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,1.2911,1.0491
+b,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,1.4579,1.0710
+b,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,2.1212,1.3594
+b,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,2.8213,1.5147
+b,3,psi1 = 0.13,down,Aluminum (R = 0.6 cm),U_th,4.1946,1.7810
+b,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,3.0884,1.0321
+b,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,13.1358,2.5941
+b,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,24.6877,3.5365
+b,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,43.6355,4.6386
+b,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,71.4045,5.5903
+b,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,104.7210,6.6081
+b,3,psi1 = 0.13,square,Steel (R = 0.7 cm),U_th,145.4063,7.5009
